@@ -15,7 +15,7 @@ let tasks = [
 app.get('/api/health', (req, res) => {
     res.json({
         status: 'OK',
-        student_id: 'ใส่รหัสนิสิตของตนเอง'
+        student_id: '6840205543'
     });
 });
 
